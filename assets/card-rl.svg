@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-label="Darkest Dungeon combat agents">
+<rect x="0.5" y="0.5" width="579" height="209" rx="12" fill="#0b1320" stroke="#22324a"/>
+<rect x="0" y="0" width="5" height="210" rx="2" fill="#fbbf24"/>
+<text x="26" y="34" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#fbbf24" letter-spacing="1">REINFORCEMENT LEARNING</text>
+<text x="26" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Darkest Dungeon combat agents</text>
+<text x="26" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a9b4c2">The game's combat as a Gymnasium environment, agents</text>
+<text x="26" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a9b4c2">trained with MaskablePPO, and an advisor that reads</text>
+<text x="26" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a9b4c2">the live game's saves.</text>
+<text x="554" y="66" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fbbf24">PPO</text>
+<text x="554" y="86" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7a8c">with invalid-action</text>
+<text x="554" y="101" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7a8c">masking</text>
+<line x1="26" y1="164" x2="554" y2="164" stroke="#22324a"/>
+<text x="26" y="188" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#6b7a8c">Gymnasium · sb3-contrib · PyTorch · pytest</text>
+</svg>
